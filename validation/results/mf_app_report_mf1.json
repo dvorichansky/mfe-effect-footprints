@@ -1,0 +1,82 @@
+{
+  "runs": [
+    {
+      "run": 1,
+      "modules": [
+        "host",
+        "mf:remote1",
+        "mf:remote2"
+      ],
+      "containers": [
+        {
+          "name": "remote2",
+          "creator": "http://127.0.0.1:8772/remoteEntry.js",
+          "nkeys": 2
+        },
+        {
+          "name": "remote1",
+          "creator": "http://127.0.0.1:8771/remoteEntry.js",
+          "nkeys": 2
+        }
+      ],
+      "unknown_events": {},
+      "false_positives": [],
+      "false_negatives": []
+    },
+    {
+      "run": 2,
+      "modules": [
+        "host",
+        "mf:remote1",
+        "mf:remote2"
+      ],
+      "containers": [
+        {
+          "name": "remote1",
+          "creator": "http://127.0.0.1:8771/remoteEntry.js",
+          "nkeys": 2
+        },
+        {
+          "name": "remote2",
+          "creator": "http://127.0.0.1:8772/remoteEntry.js",
+          "nkeys": 2
+        }
+      ],
+      "unknown_events": {},
+      "false_positives": [],
+      "false_negatives": []
+    },
+    {
+      "run": 3,
+      "modules": [
+        "host",
+        "mf:remote1",
+        "mf:remote2"
+      ],
+      "containers": [
+        {
+          "name": "remote1",
+          "creator": "http://127.0.0.1:8771/remoteEntry.js",
+          "nkeys": 2
+        },
+        {
+          "name": "remote2",
+          "creator": "http://127.0.0.1:8772/remoteEntry.js",
+          "nkeys": 2
+        }
+      ],
+      "unknown_events": {},
+      "false_positives": [],
+      "false_negatives": []
+    }
+  ],
+  "grouping_errors": [],
+  "summary": {
+    "tp": 27,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "grouping_errors": 0
+  }
+}

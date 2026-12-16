@@ -1,0 +1,380 @@
+{
+  "sites": 20,
+  "reasons": {
+    "collected": 13,
+    "robots": 1,
+    "load_failed": 2,
+    "mf_not_confirmed": 3,
+    "lt_2_own_modules": 1
+  },
+  "eligible": {
+    "k": 13,
+    "n": 20,
+    "share_ci": [
+      0.65,
+      0.4328542750684442,
+      0.818808176876017
+    ]
+  },
+  "eligible_by_stratum": {
+    "remote_entry": {
+      "k": 13,
+      "n": 20,
+      "share_ci": [
+        0.65,
+        0.4328542750684442,
+        0.818808176876017
+      ]
+    }
+  },
+  "Y_WW": {
+    "k": 3,
+    "n": 13,
+    "p_ci": [
+      0.23076923076923078,
+      0.08179528654269594,
+      0.5025637616051964
+    ]
+  },
+  "Y_any": {
+    "k": 4,
+    "n": 13,
+    "p_ci": [
+      0.3076923076923077,
+      0.12680703567070326,
+      0.5763065701492199
+    ]
+  },
+  "Y_G_WW": {
+    "k": 1,
+    "n": 13,
+    "p_ci": [
+      0.07692307692307693,
+      0.013710421090225994,
+      0.333139511713605
+    ]
+  },
+  "Y_G_RW": {
+    "k": 4,
+    "n": 13,
+    "p_ci": [
+      0.3076923076923077,
+      0.12680703567070326,
+      0.5763065701492199
+    ]
+  },
+  "Y_S_WW": {
+    "k": 1,
+    "n": 13,
+    "p_ci": [
+      0.07692307692307693,
+      0.013710421090225994,
+      0.333139511713605
+    ]
+  },
+  "Y_S_RW": {
+    "k": 0,
+    "n": 13,
+    "p_ci": [
+      0.0,
+      0.0,
+      0.22809537513180025
+    ]
+  },
+  "Y_D_WW": {
+    "k": 0,
+    "n": 13,
+    "p_ci": [
+      0.0,
+      0.0,
+      0.22809537513180025
+    ]
+  },
+  "Y_D_RW": {
+    "k": 1,
+    "n": 13,
+    "p_ci": [
+      0.07692307692307693,
+      0.013710421090225994,
+      0.333139511713605
+    ]
+  },
+  "Y_C_WW": {
+    "k": 3,
+    "n": 13,
+    "p_ci": [
+      0.23076923076923078,
+      0.08179528654269594,
+      0.5025637616051964
+    ]
+  },
+  "Y_C_RW": {
+    "k": 0,
+    "n": 13,
+    "p_ci": [
+      0.0,
+      0.0,
+      0.22809537513180025
+    ]
+  },
+  "mm_Y_WW": {
+    "k": 2,
+    "n": 4,
+    "p_ci": [
+      0.5,
+      0.15003898774401986,
+      0.8499610122559802
+    ]
+  },
+  "dom_Y_WW": {
+    "k": 2,
+    "n": 8,
+    "p_ci": [
+      0.25,
+      0.07147921209795555,
+      0.5907245720727483
+    ]
+  },
+  "top_conflicting_locations": [
+    {
+      "resource": "G",
+      "type": "RW",
+      "location": "Zone",
+      "sites": 2
+    },
+    {
+      "resource": "G",
+      "type": "RW",
+      "location": "__core-js_shared__",
+      "sites": 2
+    },
+    {
+      "resource": "G",
+      "type": "RW",
+      "location": "@angular-architects/module-federation-tools",
+      "sites": 1
+    },
+    {
+      "resource": "G",
+      "type": "RW",
+      "location": "ng",
+      "sites": 1
+    },
+    {
+      "resource": "G",
+      "type": "RW",
+      "location": "platform",
+      "sites": 1
+    },
+    {
+      "resource": "G",
+      "type": "RW",
+      "location": "webpackChunkLibKey",
+      "sites": 1
+    },
+    {
+      "resource": "G",
+      "type": "RW",
+      "location": "webpackChunksomos",
+      "sites": 1
+    },
+    {
+      "resource": "G",
+      "type": "RW",
+      "location": "webpackChunkauth",
+      "sites": 1
+    },
+    {
+      "resource": "S",
+      "type": "WW",
+      "location": "local:currentTheme",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--background-primary",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--background-secondary",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-back-header",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-barra-footer",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-boton-auth",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-boton-buscador",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-boton-buscar",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-cuaternario",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-fondo",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-fondo-footer",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-fondo-login",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-fuente-footer",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-fuente-header",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-header-login",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-notificacion",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-primario",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-secundario",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-terciario",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-texto-primario",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-texto-secundario",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--color-texto-terciario",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--imagen-code-url",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--imagen-codeBack-url",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--imagen-imgUpdateBack-url",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--imagen-imgUpdateBackMovil-url",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--imagen-recover-url",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--imagen-update-password-url",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--logo-url",
+      "sites": 1
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "var:--logo-url-login",
+      "sites": 1
+    },
+    {
+      "resource": "G",
+      "type": "RW",
+      "location": "agoda",
+      "sites": 1
+    },
+    {
+      "resource": "G",
+      "type": "RW",
+      "location": "bootstrap",
+      "sites": 1
+    }
+  ]
+}

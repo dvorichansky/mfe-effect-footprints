@@ -1,0 +1,27 @@
+site_id,url,status,reason,runs_ok,final_url,mf_containers,seconds,error
+p0001,https://le2.libmaneducation.com/,collected,,3,https://le2.libmaneducation.com/learn,1,116.4,
+p0002,https://mcgrawhill.docebosaas.com/,collected,,3,https://mcgrawhill.docebosaas.com/learn,1,122.8,
+p0003,https://librarysearch.bond.edu.au/,collected,,3,https://librarysearch.bond.edu.au/nde/home?vid=61BOND_INST:NDE&lang=en,3,75.8,
+p0004,https://central13j.benchmarkuniverse.com/,excluded,robots,0,,0,0.0,
+p0005,https://dvagov-vhventures-prod-portal.powerappsportals.us/,collected,,3,https://dvagov-vhventures-prod-portal.powerappsportals.us/,1,116.0,
+p0006,https://www.somosbancolombia.com.co/,collected,,3,https://www.somosbancolombia.com.co/login,3,34.3,
+p0007,https://tables.mws.ru/,excluded,load_failed,0,,0,0.0,"TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to ""https://tables.mws.ru/"", waiting until ""load""
+"
+p0008,https://www.sayprimer.com/,collected,,3,https://www.sayprimer.com/,1,35.8,
+p0009,https://www.24-7golf.com/,excluded,mf_not_confirmed,3,https://www.24-7golf.com/,0,65.9,
+p0010,https://www.myhealthtoolkitbsa.com/,excluded,load_failed,0,,0,0.0,"TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to ""https://www.myhealthtoolkitbsa.com/"", waiting until ""load""
+"
+p0011,https://www.staymiles.china-airlines.com/,collected,,3,https://www.staymiles.china-airlines.com/,12,110.2,
+p0012,https://account.zhihuiya.com/,collected,,3,https://account.zhihuiya.com/#/,1,89.7,
+p0013,https://bspace2-fe.bukitmakmur.com/,collected,,3,https://bspace2-fe.bukitmakmur.com/,45,288.6,
+p0014,https://crechemanhattan.com/,excluded,mf_not_confirmed,3,https://crechemanhattan.com/,0,101.9,
+p0015,https://orarioisbarsantigalilei.altervista.org/,collected,,3,https://orarioisbarsantigalilei.altervista.org/login,1,25.4,
+p0016,https://skytrofahcp.com/,collected,,3,https://skytrofahcp.com/,1,43.3,
+p0017,https://hydi.um.edu.mt/,collected,,3,https://hydi.um.edu.mt/nde/home?vid=356MALT_INST:NDE_VU1&lang=en,1,31.9,
+p0018,https://testaviva.dk/,collected,,3,https://testaviva.dk/,1,36.9,
+p0019,https://partnerportalmiami.powerappsportals.com/,collected,,3,https://partnerportalmiami.powerappsportals.com/en-US/,1,36.2,
+p0020,https://lovesexxxy.com/,excluded,mf_not_confirmed,3,https://lovesexxxy.com/,0,23.3,

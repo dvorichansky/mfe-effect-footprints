@@ -1,0 +1,380 @@
+{
+  "sites": 160,
+  "reasons": {
+    "collected": 96,
+    "lt_2_own_modules": 10,
+    "mf_not_confirmed": 29,
+    "load_failed": 9,
+    "robots": 16
+  },
+  "eligible": {
+    "k": 96,
+    "n": 160,
+    "share_ci": [
+      0.6,
+      0.5226048363534247,
+      0.6727059245400325
+    ]
+  },
+  "eligible_by_stratum": {
+    "srs": {
+      "k": 96,
+      "n": 160,
+      "share_ci": [
+        0.6,
+        0.5226048363534247,
+        0.6727059245400325
+      ]
+    }
+  },
+  "Y_WW": {
+    "k": 22,
+    "n": 96,
+    "p_ci": [
+      0.22916666666666666,
+      0.15648917097391093,
+      0.32268510609846135
+    ]
+  },
+  "Y_any": {
+    "k": 30,
+    "n": 96,
+    "p_ci": [
+      0.3125,
+      0.22850954579087288,
+      0.41091879987461555
+    ]
+  },
+  "Y_G_WW": {
+    "k": 14,
+    "n": 96,
+    "p_ci": [
+      0.14583333333333334,
+      0.08890205745298853,
+      0.23001815102626766
+    ]
+  },
+  "Y_G_RW": {
+    "k": 25,
+    "n": 96,
+    "p_ci": [
+      0.2604166666666667,
+      0.18305899917874718,
+      0.35621055361604365
+    ]
+  },
+  "Y_S_WW": {
+    "k": 3,
+    "n": 96,
+    "p_ci": [
+      0.03125,
+      0.010684070288098646,
+      0.08788679387562272
+    ]
+  },
+  "Y_S_RW": {
+    "k": 6,
+    "n": 96,
+    "p_ci": [
+      0.0625,
+      0.028956674141654502,
+      0.12970946574448544
+    ]
+  },
+  "Y_D_WW": {
+    "k": 1,
+    "n": 96,
+    "p_ci": [
+      0.010416666666666666,
+      0.0018411701964697394,
+      0.056666176818972576
+    ]
+  },
+  "Y_D_RW": {
+    "k": 10,
+    "n": 96,
+    "p_ci": [
+      0.10416666666666667,
+      0.05757153215110315,
+      0.1812216420315949
+    ]
+  },
+  "Y_C_WW": {
+    "k": 15,
+    "n": 96,
+    "p_ci": [
+      0.15625,
+      0.09703709953976855,
+      0.2419148675136271
+    ]
+  },
+  "Y_C_RW": {
+    "k": 0,
+    "n": 96,
+    "p_ci": [
+      0.0,
+      0.0,
+      0.03847558844130279
+    ]
+  },
+  "mm_Y_WW": {
+    "k": 8,
+    "n": 25,
+    "p_ci": [
+      0.32,
+      0.172051902198581,
+      0.5158973087951597
+    ]
+  },
+  "dom_Y_WW": {
+    "k": 16,
+    "n": 51,
+    "p_ci": [
+      0.3137254901960784,
+      0.20327678393067292,
+      0.4502699964143688
+    ]
+  },
+  "top_conflicting_locations": [
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:body",
+      "sites": 11
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:html",
+      "sites": 9
+    },
+    {
+      "resource": "G",
+      "type": "RW",
+      "location": "__core-js_shared__",
+      "sites": 7
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:*",
+      "sites": 7
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:.container",
+      "sites": 5
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:.text-center",
+      "sites": 5
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:.text-left",
+      "sites": 5
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:::after",
+      "sites": 5
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:::before",
+      "sites": 5
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:a",
+      "sites": 5
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:b",
+      "sites": 5
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:button",
+      "sites": 5
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:img",
+      "sites": 5
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:strong",
+      "sites": 5
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:textarea",
+      "sites": 5
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:.bg-white",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:.ease-in",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:.ease-in-out",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:.font-bold",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:.mx-auto",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:.p-0",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:.text-white",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:[type=\"search\"]",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:audio",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:blockquote",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:canvas",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:code",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:dd",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:dl",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:fieldset",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:figure",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:h1",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:h2",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:h3",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:h4",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:h5",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:h6",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:hr",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:input",
+      "sites": 4
+    },
+    {
+      "resource": "C",
+      "type": "WW",
+      "location": "sel:kbd",
+      "sites": 4
+    }
+  ]
+}

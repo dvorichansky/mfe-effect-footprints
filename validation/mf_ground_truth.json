@@ -1,0 +1,81 @@
+{
+  "_comment": "Planted conflicts of the local Module Federation app (validation/mf-app), written from the sources before the evaluation run. Pairs of own modules; host = page HTML + host bundles; remotes = everything served from the remote's base URL. host-remote: remote1 reads #root from the host HTML (D, R/W). Container globals (remote1, remote2) are the MF loading contract and are excluded from locations (see footprints.CONTRACT_GLOBALS).",
+  "modules": {
+    "http://127.0.0.1:8770/": "host",
+    "http://127.0.0.1:8771/": "mf:remote1",
+    "http://127.0.0.1:8772/": "mf:remote2"
+  },
+  "pairs": {
+    "mf:remote1|mf:remote2": {
+      "G": {
+        "WW": [
+          "sharedConfig"
+        ],
+        "RW": [
+          "sharedConfig"
+        ]
+      },
+      "S": {
+        "WW": [
+          "local:auth"
+        ],
+        "RW": [
+          "local:auth"
+        ]
+      },
+      "D": {
+        "WW": [
+          "toast"
+        ],
+        "RW": [
+          "toast"
+        ]
+      },
+      "C": {
+        "WW": [
+          "sel:.button",
+          "var:--brand"
+        ],
+        "RW": []
+      }
+    },
+    "host|mf:remote1": {
+      "G": {
+        "WW": [],
+        "RW": []
+      },
+      "S": {
+        "WW": [],
+        "RW": []
+      },
+      "D": {
+        "WW": [],
+        "RW": [
+          "root"
+        ]
+      },
+      "C": {
+        "WW": [],
+        "RW": []
+      }
+    },
+    "host|mf:remote2": {
+      "G": {
+        "WW": [],
+        "RW": []
+      },
+      "S": {
+        "WW": [],
+        "RW": []
+      },
+      "D": {
+        "WW": [],
+        "RW": []
+      },
+      "C": {
+        "WW": [],
+        "RW": []
+      }
+    }
+  }
+}

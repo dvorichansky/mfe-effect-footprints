@@ -1,0 +1,20 @@
+{
+  "_comment": "Conflicting locations of the pair (module A, module B) at the granularity of Table 1.1, written from the module sources of mfe-interference (scenarios 01, 02, 04, 05). G: top-level window property; a write of the same value counts as a read, so in fix=1 of scenario 01 the second module only reads window.__mf (R/W, no W/W). C: reads are not observable, so only W/W; selectors of rules with only custom properties (:root) are not locations. D: after the user actions of run.py (both dialogs opened).",
+  "01-global": {
+    "0": {"WW": ["appConfig"], "RW": ["appConfig"]},
+    "1": {"WW": [], "RW": ["__mf"]}
+  },
+  "02-storage": {
+    "0": {"WW": ["local:session"], "RW": ["local:session"]},
+    "1": {"WW": [], "RW": []}
+  },
+  "04-dom": {
+    "0": {"WW": ["modal"], "RW": ["modal"]},
+    "1": {"WW": [], "RW": []}
+  },
+  "05-css": {
+    "0": {"WW": ["sel:.btn", "sel:.badge", "sel:.hint", "var:--accent"], "RW": []},
+    "1": {"WW": ["var:--accent"], "RW": []},
+    "2": {"WW": [], "RW": []}
+  }
+}

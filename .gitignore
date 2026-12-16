@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+validation/mf-app/node_modules/
+validation/mf-app/dist/
+validation/mf-app/dist-mf2/
+data/*/raw/
+.DS_Store
