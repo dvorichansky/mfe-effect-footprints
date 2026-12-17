@@ -1,7 +1,8 @@
 """Site-level indicators (formulas 1.4-1.6) from raw collector output.
 
 Writes to <data>/derived/:
-    sites.csv      one row per site: status, modules, indicators Y_s^{r,k}, Y_s^WW, Y_s, c_s, reliability
+    sites.csv      one row per site: status, modules (incl. names of all remotes), indicators Y_s^{r,k},
+                   Y_s^WW, Y_s, c_s, reliability, C conflicts at (selector, property) granularity
     modules.csv    one row per module: category and footprint sizes |R_r|, |W_r|
     conflicts.csv  one row per conflicting location of a pair of own modules
     summary.json   share of eligible sites, p_WW and per-resource shares with Wilson 95% intervals,
@@ -107,7 +108,12 @@ def main() -> None:
             own = g.own_modules()
             n_remote = sum(1 for m in own if m != 'host')
             total = sum(len(r['data']['events']) for r in runs)
+            # all remotes found on the page (also those without observable accesses, which are absent
+            # from modules.csv): used to recognise sites of the same platform
+            remote_names = sorted(m[3:] for m in own if m != 'host')
             row.update(n_containers=g.n_containers, n_own_modules=len(own), n_mf_remote=n_remote,
+                       n_observed_remote=sum(1 for m in own if m != 'host' and m in fp),
+                       remote_names='|'.join(remote_names),
                        n_third_party=sum(1 for c in cat.values() if c == 'third-party'),
                        unknown_share=round(sum(unknown.values()) / total, 4) if total else '',
                        reliability=reliability(runs, g.module),
@@ -133,6 +139,15 @@ def main() -> None:
                 ownd = sorted({'host'} | {m for m, c in catd.items() if c == 'mf-remote'})
                 dind, _ = indicators(fpd, ownd, 'dom_')
                 row['dom_Y_WW'] = dind['dom_Y_WW'] if len(ownd) >= 2 else ''
+                # finer granularity for C: (selector, property) pairs recorded as resource C2 by inject.js
+                fpc, _, _ = footprints(runs, g.module, resources=['C', 'C2'])
+                cconf = site_conflicts(fpc, own, ['C', 'C2'])
+                sel = {x for per in cconf.values() for x in per['C']['WW'] if x.startswith('sel:')}
+                has_var = any(x.startswith('var:') for per in cconf.values() for x in per['C']['WW'])
+                sel_prop = {x.split('|')[0] for per in cconf.values() for x in per['C2']['WW']}
+                row['c_sel_WW'] = len(sel)                    # selectors written by two own modules
+                row['c_sel_prop_WW'] = len(sel_prop)          # ... that also share at least one property
+                row['Y_Cprop_WW'] = int(bool(sel_prop) or has_var)
                 for (a, b), per in conf.items():
                     for r in RESOURCES:
                         for t in ('WW', 'RW'):
