@@ -33,7 +33,7 @@ estimating potential interference of Module Federation modules on public website
 ## Raw records
 
 The raw browser records are not stored in git (≈170 MB). They are attached to the
-[`raw-data` release](https://github.com/dvorichansky/mfe-effect-footprints/releases/tag/raw-data):
+[`raw-data-v2` release](https://github.com/dvorichansky/mfe-effect-footprints/releases/tag/raw-data-v2):
 
 - `main_raw.zip` + `main_raw.z01` — main collection, 160 sites (split zip: put both files in one folder and unzip `main_raw.zip`);
 - `pilot_raw_v2.zip` — pilot, 20 sites, collected with the fixed MF detection.
